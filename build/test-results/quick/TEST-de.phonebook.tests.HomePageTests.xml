@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="de.phonebook.tests.HomePageTests" tests="1" skipped="0" failures="0" errors="0" timestamp="2026-04-18T11:02:18.638Z" hostname="FUJITSU" time="0.033">
+  <properties/>
+  <testcase name="isHomeComponentPresentTest" classname="de.phonebook.tests.HomePageTests" time="0.033"/>
+  <system-out><![CDATA[13:02:18.636 [Test worker] INFO  de.phonebook.core.TestBase -- Start test isHomeComponentPresentTest with data: []
+13:02:18.675 [Test worker] INFO  de.phonebook.core.TestBase -- PASSED: isHomeComponentPresentTest
+13:02:18.676 [Test worker] INFO  de.phonebook.core.TestBase -- Stop test
+13:02:18.676 [Test worker] INFO  de.phonebook.core.TestBase -- *********************************************************
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
